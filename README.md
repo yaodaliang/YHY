@@ -1,0 +1,2 @@
+# YHY
+Divination methods
